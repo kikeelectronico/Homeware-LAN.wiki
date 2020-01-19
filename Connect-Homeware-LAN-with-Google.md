@@ -53,7 +53,7 @@ Go to <a href="https://console.actions.google.com/" target="blanck">Actions on G
 3. Click `Create Credentials`.
 4. Select `API key`.
 
-Take note of the new API key, we will use it later.
+Take note of the new API key, we will use it later. (Not implemented yet, but write the API key down).
 
 ## Configure the project in Actions on Google
 
