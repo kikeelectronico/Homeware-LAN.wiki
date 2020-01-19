@@ -87,13 +87,13 @@ https://<your.domain.com>/smarthome
 
 ## Link your Account
 
-Use your smartphone to link the project.
+Use your smartphone to link the project. The Home App changes frequently, so it is possible that this steps are not correct.
 
 1. Open Google Home App.
 
-2. Select `Add`.
+2. Select the `+` button at the top left corner.
 
-3. Select `New device`.
+3. Select 'Set a device'.
 
 4. Select `Works with Google`.
 
