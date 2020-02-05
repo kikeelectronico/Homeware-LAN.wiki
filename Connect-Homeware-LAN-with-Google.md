@@ -57,7 +57,7 @@ Take note of the new API key, we will use it later. (Not implemented yet, but wr
 
 ## Configure the project in Actions on Google
 
-1. Go to the <a href="https://console.firebase.google.com" target="blanck">Firebase console</a> and select the project.
+1. Go to the <a href="https://console.actions.google.com" target="blanck">Actions console</a> and select the project.
 
 2. Select `Develop` from the top menu and then select `Actions` in the left side menu.
 
