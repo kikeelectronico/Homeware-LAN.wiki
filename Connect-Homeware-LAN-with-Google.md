@@ -79,7 +79,7 @@ https://<your.domain.com>/smarthome
 | Authorization URL | https://<your.domain.com>/auth |
 | Token URL | https://<your.domain.com>/token |
 
-7. Enable `Google to transmit clientID and secret via HTTP basic auth header` in Configure your Client by clicking 'Next'.
+7. Enable `Google to transmit clientID and secret via HTTP basic auth header` in Configure your Client and clicking 'Save'.
 
 8. Go to the `Test` section in the top menu.
 
