@@ -8,7 +8,7 @@ Welcome to the Homeware-LAN wiki!
 
 <a href="https://github.com/kikeelectronico/Homeware-LAN/wiki/Update-Homeware-LAN-to-a-new-version" target="blanck">Update Homeware LAN to a new version</a>
 
-<a href="https://github.com/kikeelectronico/Homeware-LAN/wiki/Communicate-a-hardware-device-with-Homeware-LAN" target="blanck">Communicate a Hardware device with Homeware-LAN</a>
+<a href="https://github.com/kikeelectronico/Homeware-LAN/wiki/Communicate-a-hardware-device-with-Homeware-LAN" target="blanck">Communicate a Hardware device with Homeware LAN</a>
 
 # Advanced users
 
