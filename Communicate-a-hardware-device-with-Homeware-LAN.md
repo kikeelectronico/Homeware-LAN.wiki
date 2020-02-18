@@ -23,7 +23,7 @@ Imagine that we have a light in which both the On/Off status and the brightness 
 
 The JSON above has two parameters, the On/Off status and the brightness.
 
-Due to the data sended by Homeware depends on both the device type and your device configuration, you can use the ```request``` intent describe in the [Hardware to Homeware - request data](#Hardware to Homeware - request data) section to see the data for an specific device.
+Due to the data sended by Homeware depends on both the device type and your device configuration, you can use the ```request``` intent describe in the Hardware to Homeware - request data section to see the data for an specific device.
 
 ## Hardware to Homeware - send data
 The hardware can send data back to Homeware sending the data to the topic ```control``` and using the next format:
@@ -44,7 +44,7 @@ The last parameter that must be configured is the intent, it can be set to:
 
 ```rules``` -> Means that we want to store the new value and verify all rules. It could be interesting if we know that one or more rules uses the parameter that we are changing as a trigger for do another job.
 
-```request``` -> It will be address in [Hardware to Homeware - request data](#Hardware to Homeware - request data).
+```request``` -> It will be address in Hardware to Homeware - request data.
 
 So, the complete request can be something like: 
 
