@@ -10,6 +10,10 @@ Welcome to the Homeware-LAN wiki!
 
 <a href="https://github.com/kikeelectronico/Homeware-LAN/wiki/Communicate-a-hardware-device-with-Homeware-LAN" target="blanck">Communicate a Hardware device with Homeware LAN</a>
 
+# Reminders
+
+<a href="" target="blanck">Renew the SSL Certificate</a>
+
 # Advanced users
 
 <a href="https://github.com/kikeelectronico/Homeware-LAN/wiki/Compose-a-JSON-for-a-rule" target="blanck">Compose a JSON for rules</a>
