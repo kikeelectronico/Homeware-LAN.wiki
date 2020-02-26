@@ -64,7 +64,7 @@ Take note of the new API key, we will use it later. (Not implemented yet, but wr
 3. Add the fullfillment URL using your domain.
 
 ```Markdown
-https://<your.domain.com>/smarthome
+https://<your.domain.com>/smarthome/
 ```
 4. Select `Save`.
 
@@ -76,8 +76,8 @@ https://<your.domain.com>/smarthome
 | --- | --- |
 | Client ID | 123 |
 | Client Secret | 456 |
-| Authorization URL | https://<your.domain.com>/auth |
-| Token URL | https://<your.domain.com>/token |
+| Authorization URL | https://<your.domain.com>/auth/ |
+| Token URL | https://<your.domain.com>/token/ |
 
 7. Enable `Google to transmit clientID and secret via HTTP basic auth header` in Configure your Client and clicking 'Save'.
 
