@@ -70,7 +70,7 @@ https://<your.domain.com>/smarthome/
 
 5. Go to `Account Linking` in the left side menu.
 
-6. Enter the Client Information as follow and click `Next`:
+6. Enter the Client Information that the Homeware assistant gives you and click `Next`:
 
 | Parameter | Value |
 | --- | --- |
