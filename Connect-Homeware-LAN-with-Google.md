@@ -72,13 +72,6 @@ https://<your.domain.com>/smarthome/
 
 6. Enter the Client Information that the Homeware assistant gives you and click `Next`:
 
-| Parameter | Value |
-| --- | --- |
-| Client ID | 123 |
-| Client Secret | 456 |
-| Authorization URL | https://<your.domain.com>/auth/ |
-| Token URL | https://<your.domain.com>/token/ |
-
 7. Enable `Google to transmit clientID and secret via HTTP basic auth header` in Configure your Client and clicking 'Save'.
 
 8. Go to the `Test` section in the top menu.
