@@ -18,4 +18,4 @@ Welcome to the Homeware-LAN wiki!
 
 <a href="https://github.com/kikeelectronico/Homeware-LAN/wiki/Compose-a-JSON-for-a-rule" target="blanck">Compose a JSON for rules</a>
 
-<a href="https://kikeelectronico.github.io/Homeware-LAN/" target="blanck">API Documentation</a>
+<a href="https://kikeelectronico.github.io/Homeware-LAN/api/" target="blanck">API Documentation</a>
