@@ -2,6 +2,7 @@ Remember that the SSL certificate that you have installed will be revoked 3 mont
 ```
 sudo certbot --nginx
 ```
+Make sure that the 80 WAN port is forwarding to the 80 port of the Raspberry Pi.
 
 You can find the revoke date using your web browser:
 
