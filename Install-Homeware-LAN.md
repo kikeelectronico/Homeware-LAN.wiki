@@ -1,6 +1,6 @@
 In order to works, you need to use a Raspberry Pi and a hardware device like an ESP8266 or similar. Follow this steps:
 
-1. Clone this repository on your Raspberry Pi.
+1. Clone this repository on your Raspberry Pi. Clone it inside the ```pi``` user directory.
 2. Run:
 ```
 cd Homeware-LAN
