@@ -42,41 +42,28 @@ Go to <a href="https://console.actions.google.com/" target="blanck">Actions on G
 <img src="https://github.com/kikeelectronico/homeware/raw/master/images/B2C4.png"/>
 </kbd>
 
-5. Go to `Develop` from the top manu and select `Invocation` in the left side menu.
+5. Go to `Develop` from the top menu and select `Invocation` in the left side menu.
 
 6. Write `Home` as Display Name and click `Save`.
 
-## Enable HomeGraph API
+7. Select `Develop` from the top menu and then select `Actions` in the left side menu.
 
-1. Go to <a href="https://console.cloud.google.com/apis/api/homegraph.googleapis.com/overview">Google Cloud Platform</a>, select your project if it is not selected and enable the HomeGraph API.
-2. Select `Credentials` under `APIs & Services` from the left side menu.
-3. Click `Create Credentials`.
-4. Select `API key`.
-
-Take note of the new API key, we will use it later. (Not implemented yet, but write the API key down).
-
-## Configure the project in Actions on Google
-
-1. Go to the <a href="https://console.actions.google.com" target="blanck">Actions console</a> and select the project.
-
-2. Select `Develop` from the top menu and then select `Actions` in the left side menu.
-
-3. Add the fullfillment URL using your domain.
+8. Add the fullfillment URL using your domain.
 
 ```Markdown
 https://<your.domain.com>/smarthome/
 ```
-4. Select `Save`.
+9. Select `Save`.
 
-5. Go to `Account Linking` in the left side menu.
+10. Go to `Account Linking` in the left side menu.
 
-6. Enter the Client Information that the Homeware assistant gives you and click `Next`:
+11. Enter the Client Information that the Homeware assistant gives you and click `Next`:
 
-7. Enable `Google to transmit clientID and secret via HTTP basic auth header` in Configure your Client and clicking 'Save'.
+12. Enable `Google to transmit clientID and secret via HTTP basic auth header` in Configure your Client and clicking 'Save'.
 
-8. Go to the `Test` section in the top menu.
+13. Go to the `Test` section in the top menu.
 
-9. Select `START TESTING`.
+14. Select `START TESTING`.
 
 ## Link your Account
 
