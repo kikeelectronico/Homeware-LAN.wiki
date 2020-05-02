@@ -32,7 +32,7 @@ The hardware can send data back to Homeware sending the data to the topic ```dev
 {"id":"<device-id>","param":"<param-to-change>","value":"<new-value-for-param>","intent":"<new-intent>"}
 ```
 ### Example
-Imagine that we have a smart bulb which ```<device-id>``` at Homeware is light001 and we want to change its brightness to 80%. We will send to ```control``` topic:
+Imagine that we have a smart bulb which ```<device-id>``` at Homeware is light001 and we want to change its brightness to 80%. We will send to ```device/control``` topic:
 
 ```
 {"id":"light001","param":"brightness","value":"80","intent":"<new-intent>"}
@@ -54,7 +54,7 @@ So, the complete request can be something like:
 
 ## Hardware to Homeware - request data
 
-The hardware can request its information to Homeware at any time by sending a request to ```control``` topic and using ```request``` as intent.
+The hardware can request its information to Homeware at any time by sending a request to ```device/control``` topic and using ```request``` as intent.
 
 ```
 {"id":"light001","param":"","value":"","intent":"request"}
