@@ -23,7 +23,7 @@ Imagine that we have a light in which both the On/Off status and the brightness 
 
 The JSON above has two parameters, the On/Off status and the brightness.
 
-Due to the data sended by Homeware depends on both the device type and your device configuration, you can use the ```request``` intent describe in the Hardware to Homeware - request data section to see the data for an specific device.
+Due to the data sent by Homeware depends on both the device type and your device configuration, you can use the ```request``` intent describe in the Hardware to Homeware - request data section to see the data for an specific device.
 
 ## Hardware to Homeware - send data
 The hardware can send data back to Homeware sending the data to the topic ```device/control``` and using the next format:
