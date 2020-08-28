@@ -1,4 +1,4 @@
-Homeware LAN uses MQTT for communicate with your hardware devices. You can use any example and library that you want in order to make it work.
+Homeware LAN uses MQTT for communicate with your hardware devices. You can use any example and library that you want in order to make it works.
 
 # Connection data
 **Host**: It is the IP of your Raspberry Pi.
