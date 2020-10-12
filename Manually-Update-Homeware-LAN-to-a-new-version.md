@@ -1,16 +1,16 @@
 Run the following commands:
 ```
-cd Homeware-LAN
+cd /usr/share/Homeware-LAN
 ```
 ```
-git pull
+sudo git pull
 ```
 ```
-sudo systemctl start homeware
+sudo systemctl restart homeware
 ```
 ```
-sudo systemctl start homewareMQTT
+sudo systemctl restart homewareMQTT
 ```
 ```
-sudo systemctl start homewareTasks
+sudo systemctl restart homewareTasks
 ```
