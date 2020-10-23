@@ -76,13 +76,16 @@ Open the NGINX configuration
 
 Change:
 
-`location / {
+```
+location / {
     proxy_pass http://127.0.0.1:5001;
- }`
+ }
+```
 
 for:
 
-`location / {
+```
+location / {
         root /usr/share/Homeware-LAN/web/build/;
         try_files $uri /index.html;
 }
@@ -115,4 +118,5 @@ location /token {
 location /smarthome {
         include proxy_params;
         proxy_pass http://127.0.0.1:5001;
-}`
+}
+```
