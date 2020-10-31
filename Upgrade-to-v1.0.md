@@ -29,3 +29,5 @@ Run: `sudo crontab -e` and delete the following lines:
 ## Install the new version
 
 https://github.com/kikeelectronico/Homeware-LAN/wiki/Install-Homeware-LAN
+
+Do not forget to clean your web browser's cache.
