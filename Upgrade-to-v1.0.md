@@ -1,59 +1,14 @@
-# **Don't do this yet.**
-
 # Before start
 
 Backup your system. Use the backup file option.
 
 # Process
 
-In order to upgrade to the stable version of Homeware you must change some things. 
+You shouldn't upgrade to v1.0 from an older versión. You **MUST INSTALL THE NEW VERSION** and restore your backup file after installation.
 
-## Move the installation
+# Installation process
 
-`sudo mv /home/pi/Homeware-LAN /usr/share/Homeware-LAN`
-
-`sudo chmod -R 777 /usr/share/Homeware-LAN`
-
-`cd /usr/share/Homeware-LAN`
-
-
-## Install the new services
-
-`sudo cp configuration_templates/homeware.service /lib/systemd/system/`
-
-`sudo cp configuration_templates/homewareMQTT.service /lib/systemd/system/`
-
-`sudo cp configuration_templates/homewareTasks.service /lib/systemd/system/`
-
-`sudo cp configuration_templates/homewareRedis.service /lib/systemd/system/`
-
-
-## Enable the services
-
-`sudo systemctl enable homewareMQTT`
-
-`sudo systemctl enable homewareTasks`
-
-`sudo systemctl enable homewareRedis`
-
-`sudo systemctl enable homeware`
-
-
-## Reload the daemon
-
-`sudo systemctl daemon-reload`
-
-
-## Start the services
-
-`sudo systemctl restart homewareMQTT`
-
-`sudo systemctl restart homewareTasks`
-
-`sudo systemctl restart homewareRedis`
-
-`sudo systemctl restart homeware`
-
+First you need to delete some old files and configurations
 
 ## Delete the cron jobs
 
@@ -67,59 +22,10 @@ Run: `sudo crontab -e` and delete the following lines:
 
 @reboot sudo systemctl start homewareRedis
 
+## Delete the Redis service
 
-## Configure NGINX
+`sudo rm /lib/systemd/system/homewareRedis.service`
 
-Open the NGINX configuration
+## Install the new version
 
-`sudo nano /etc/nginx/sites-enabled/default`
-
-Change:
-
-```
-location / {
-    proxy_pass http://127.0.0.1:5001;
- }
-```
-
-for:
-
-```
-location / {
-        root /usr/share/Homeware-LAN/web/build/;
-        try_files $uri /index.html;
-}
-
-location /api {
-        include proxy_params;
-        proxy_pass http://127.0.0.1:5001;
-}
-
-location /test {
-        include proxy_params;
-        proxy_pass http://127.0.0.1:5001;
-}
-
-location /files {
-        include proxy_params;
-        proxy_pass http://127.0.0.1:5001;
-}
-
-location /auth {
-        include proxy_params;
-        proxy_pass http://127.0.0.1:5001;
-}
-
-location /token {
-        include proxy_params;
-        proxy_pass http://127.0.0.1:5001;
-}
-
-location /smarthome {
-        include proxy_params;
-        proxy_pass http://127.0.0.1:5001;
-}
-```
-Restart Nginx
-
-`sudo systemctl restart nginx`
+https://github.com/kikeelectronico/Homeware-LAN/wiki/Install-Homeware-LAN
