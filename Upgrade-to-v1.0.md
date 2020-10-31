@@ -120,3 +120,6 @@ location /smarthome {
         proxy_pass http://127.0.0.1:5001;
 }
 ```
+Restart Nginx
+
+`sudo systemctl restart nginx`
