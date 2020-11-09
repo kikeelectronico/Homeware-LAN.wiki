@@ -10,8 +10,6 @@ Welcome to the Homeware-LAN wiki!
 
 # Maintenance
 
-<a href="https://github.com/kikeelectronico/Homeware-LAN/wiki/Manually-Update-Homeware-LAN-to-a-new-version" target="blanck">Manually Update Homeware LAN to a new version</a>
-
 <a href="https://github.com/kikeelectronico/Homeware-LAN/wiki/Renew-the-SSL-Certificate" target="blanck">Renew the SSL Certificate</a>
 
 # Advanced users
