@@ -1,1 +1,1 @@
-Check this guide Follow the instructions on these guide
+Find more at https://kikeelectronico.github.io/Homeware-LAN/
